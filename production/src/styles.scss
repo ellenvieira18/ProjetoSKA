@@ -1,0 +1,44 @@
+@use 'angular/material' as mat;
+@import '.imagens.scss';
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Barlow', sans-serif;
+  background-color: var(--color-dark-blue-1000);
+  color: var(--color-text);
+}
+
+:root {
+  //font
+  --color-text: white;
+  --icons-color: white;
+
+  //system
+  --color-dark-blue-1000: #0B1D36;
+  --color-dark-blue-900: #0E2A4A;
+  --color-dark-blue-800: #112E55;
+  --color-dark-blue-700: #133663;
+  --color-darck-gray-300: #3A3E47;
+  --color-darck-gray-200: #2A2E35;
+  --color-light-gray-300: #E1E1E6;
+
+  --color-blue-button: #007BFF;
+
+  //buttons
+  --color-error: #FF4C4C;
+ --color-error-dark: #FF0000;
+ --color-success: #00FF00;
+ --color-success-dark: #008000;
+
+ //products colors
+ --color-blue: #007BFF;
+ --color-green: #28A745;
+  --color-red: #DC3545;
+ --color-yellow: #FFC107;
+}
+
+.custom-dialog .mat-mdc-dialog-component-host {
+  display: block !important;
+  background-color: var(--color-dark-blue-1000);
+}
